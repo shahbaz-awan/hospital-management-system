@@ -1,0 +1,67 @@
+# ========================
+# Visual Studio / .NET
+# ========================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.exe
+*.pdb
+*.dll
+*.cache
+*.log
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet packages (can be restored via package restore)
+packages/
+*.nupkg
+*.snupkg
+
+# NuGet restore
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Assembly Info auto-generated files
+*.AssemblyAttributes.cs
+
+# Windows / OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ========================
+# Sensitive Config Files
+# ========================
+# App.config contains DB credentials — include a template instead
+# Uncomment the line below if you want to exclude App.config from git:
+# App.config
+
+# ========================
+# Temp and local files
+# ========================
+*.tmp
+*.temp
+*.bak
+*.swp
+TempPE/
+task.md
+
+# Nested git repo — exclude entirely
+consent-aware-collector/
